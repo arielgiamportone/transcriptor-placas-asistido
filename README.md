@@ -1,3 +1,7 @@
+<img src="assets/banner.webp" width="100%" alt="Banner de transcriptor-placas-asistido"/>
+
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 # 🏭 Transcriptor de Placas Industriales Asistido V1
 
 > Sistema profesional de transcripción asistida por IA para placas técnicas de motores industriales
@@ -141,7 +145,7 @@ graph LR
 
 ```bash
 # 1. Clonar repositorio
-git clone https://github.com/tu-usuario/transcriptor-placas-asistido.git
+git clone https://github.com/arielgiamportone/transcriptor-placas-asistido.git
 cd transcriptor-placas-asistido
 
 # 2. Crear entorno virtual
@@ -416,8 +420,7 @@ Este proyecto está bajo la licencia MIT. Ver archivo [LICENSE](LICENSE) para m�
 ## 📧 Contacto
 
 - **Autor**: Ariel Giamportone
-- **Email**: [giamportone1@gmail.com]
-- **LinkedIn**: [Tu LinkedIn]
+- **LinkedIn**: [agiamportone](https://www.linkedin.com/in/agiamportone/)
 - **GitHub**: [@https://github.com/arielgiamportone/](https://github.com/arielgiamportone/)
 
 ---
@@ -434,7 +437,7 @@ Este proyecto está bajo la licencia MIT. Ver archivo [LICENSE](LICENSE) para m�
 ## ⭐ Si este proyecto te ayudó, dale una estrella en GitHub!
 
 ```bash
-git clone https://github.com/tu-usuario/transcriptor-placas-asistido.git
+git clone https://github.com/arielgiamportone/transcriptor-placas-asistido.git
 cd transcriptor-placas-asistido
 pip install -r requirements.txt
 streamlit run app.py
